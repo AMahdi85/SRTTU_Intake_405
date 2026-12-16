@@ -1,0 +1,4 @@
+intake
+intake.exe
+*.o
+.vscode
